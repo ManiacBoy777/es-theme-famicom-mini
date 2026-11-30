@@ -67,6 +67,7 @@ auto-lastplayed
 auto-allgames
 Dreamcast
 Sega 32x
+Steam
 
 
 Thanks to retropie forum member Stuart2773 for the inspiration.
